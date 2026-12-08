@@ -62,7 +62,7 @@ a {
 
 .desktop-nav a {
   position: relative;
-  color: var(--ink);
+  color: black;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -70,12 +70,12 @@ a {
 
 .desktop-nav a.active::after {
   content: "";
-  position: absolute;
+  position: relative;
   left: 50%;
   bottom: -34px;
   width: 24px;
   height: 3px;
-  border-radius: 2px;
+  border-radius: 7px;
   background: var(--orange);
   transform: translateX(-50%);
 }
